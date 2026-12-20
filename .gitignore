@@ -1,0 +1,19 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# Secrets & local environment (matched at any folder depth)
+**/secrets.toml
+.env
+
+# Academic docs & temporary test exports
+*.docx
+*.pdf
+*.csv
+~$*
+data_test_*
+test_data_*
